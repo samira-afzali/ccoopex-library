@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+run.sh
+start_server.sh
+CCOOPEX_Library.ipynb
+generate_notebook.py
+DEPLOY_GOOSE.md
+.dockerignore
+Dockerfile
+fly.toml
