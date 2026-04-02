@@ -189,6 +189,7 @@ async def ask(request: Request):
     options = ClaudeAgentOptions(
         system_prompt=_SYSTEM_PROMPT,
         mcp_servers={"mcp-atlassian": _MCP_SERVER},
+        permission_mode="bypassPermissions",
     )
 
     parts = []
